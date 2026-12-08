@@ -1,0 +1,20 @@
+<html>
+    <head><title>Sample page</title></head>
+        <body>
+            <h1 id="arun">This is Sample html page.</h1>
+            <input type="text"></input>
+            <button id="btn">clik me</button>
+            <p id="date"></p>
+        </body>
+
+        <script>
+            document.write("This is my first HTML Page.");
+            document.getElementById("arun").innerHTML="Arun Kumar";
+            document.getElementById("btn").onclick=displayDate;
+
+            function displayDate()
+            {
+                document.getElementsByTagName("p")[0].innerHTML= Date();
+            }
+        </script>
+</html>
