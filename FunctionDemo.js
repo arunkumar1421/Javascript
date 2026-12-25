@@ -36,4 +36,8 @@ const sub= (a,b) =>
 
 console.log("Subtraction of 2 numbers: "+ sub(6,2));
 
+(1,2)=>{
+    console.log(a+b);
+}
+
 

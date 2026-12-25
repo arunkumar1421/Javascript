@@ -32,4 +32,5 @@ console.log(Number.parseInt(b));
 console.log(Number.parseFloat(v));
 console.log(typeof(Number.parseInt(b)))
 console.log(typeof(Number.parseFloat(v)))
+console.log(typeof(b))
 

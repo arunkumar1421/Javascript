@@ -53,7 +53,7 @@ console.log(fruits.slice(2));
 console.log(fruits.sort());
 console.log(str_array.sort());
 
-fruits= ["Banana","apple","orange","Mango","Grapes"];
+fruits= ["Banana","Apple","Orange","Mango","Grapes"];
 array= [12,22,003,42,50];
 
 console.log(array.reduce((sum,num)=>sum+num,0))

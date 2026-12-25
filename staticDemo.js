@@ -9,6 +9,7 @@ class StaticDemo{
         console.log(this.a);
          console.log(StaticDemo.a);
         console.log(this.b);
+        console.log(a)
     }
 
     static showvalues()

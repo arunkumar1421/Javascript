@@ -30,3 +30,14 @@ console.log(a.includes(2))
 console.log(b.includes(100))
 console.log(a.indexOf(4))
 console.log(b.indexOf(40))
+
+let c= [4,5,1,2,3];
+
+const sum= c.reduce((sum,n)=>(sum+n),0);
+console.log(sum)
+
+const multiple= c.map(n=>n*5);
+console.log(multiple)
+
+const filter= c.filter(n=>n%5==0);
+console.log(filter)
